@@ -1,6 +1,6 @@
 # **DAX Functions – Student Learning Notes**
 
-## **Chapter 6: Lookup & Relationship Functions and Table Manipulation Functions**
+## Lookup & Relationship Functions and Table Manipulation Functions**
 
 **Objective:** Learn 19 important DAX functions with simple explanations, common datasets, examples, outputs and practice questions.
 
