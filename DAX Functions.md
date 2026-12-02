@@ -1166,5 +1166,3 @@ Complete these questions independently using the Sales Dataset.
 | 18  | Generate numbers from 1 to 100                   | GENERATESERIES   |
 | 19  | Create a single-row sales KPI table              | ROW              |
 | 20  | Create an employee table manually                | DATATABLE        |
-
-**Important instruction for students:** Create calculated tables using Modeling → New Table, calculated columns using Modeling → New Column, and measures using Modeling → New Measure. Do not confuse these three options.
