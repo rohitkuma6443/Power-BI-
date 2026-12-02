@@ -2,10 +2,6 @@
 
 ## Lookup & Relationship Functions and Table Manipulation Functions
 
-**Objective:** Learn 19 important DAX functions with simple explanations, common datasets, examples, outputs and practice questions.
-
-We will use one common Sales Dataset throughout this chapter so that students can understand each function easily.
-
 # **1. Common Dataset**
 
 First, create the following four tables in Power BI.
@@ -77,9 +73,7 @@ MonthNumber = MONTH(Calendar[Date])
 
 ### **Create Relationships**
 
-[Understanding Data Modeling in Power BI: Joins, Relationships, and Schemas Explained - DEV Community](https://images.openai.com/static-rsc-4/TFIDE61EAdoRg2i8MLyzzRpHoVsXUeXs91BnETpA5D_mfgOugnD9QiSsjcKktayRhEgfA7mBtBf-Ss7VNirJEEZQYZCVRIeSGqcbxgs8UgHjKT-W2brfoCoRhBPvz9B1i7ap7wrceiGwlmOAEtMu6b_YO1fDFLCDw61jyT1Bazs?purpose=inline)
-
-[dev.to](https://dev.to/abdihamid_idris_5b327e49e/-understanding-data-modeling-in-power-bi-joins-relationships-and-schemas-explained--337b?utm_source=chatgpt.com)
+<img src= "https://images.openai.com/static-rsc-4/TFIDE61EAdoRg2i8MLyzzRpHoVsXUeXs91BnETpA5D_mfgOugnD9QiSsjcKktayRhEgfA7mBtBf-Ss7VNirJEEZQYZCVRIeSGqcbxgs8UgHjKT-W2brfoCoRhBPvz9B1i7ap7wrceiGwlmOAEtMu6b_YO1fDFLCDw61jyT1Bazs">
 
 | One Table | Many Table | Column     |
 | --------- | ---------- | ---------- |
